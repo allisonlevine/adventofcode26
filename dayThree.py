@@ -46,4 +46,4 @@ for r1, c1 in tree_list:
         if p3 in trees and p4 in trees:
             matches += 1
 
-print("Da 2st Answer:",matches // 4)h
+print("Da 2st Answer:",matches // 4)
